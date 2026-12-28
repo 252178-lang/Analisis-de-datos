@@ -17,7 +17,4 @@ replace origen = "Creada: fuera de p1-p99 por año"    if variable == "atipico"
 order n variable etiqueta tipo unidad etiqueta_valores origen
 list, noobs abbreviate(20)
 
-export excel using "$clean/diccionario_variables.xlsx", ///
-       firstrow(variables) replace
-
-log close
+export
