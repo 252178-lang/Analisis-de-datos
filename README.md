@@ -6,10 +6,7 @@
     <title>Contador en GitHub</title>
     <style>
       body { font-family: system-ui, sans-serif; display: grid; place-items: center; min-height: 100vh; margin: 0; }
-      .card { text-align: center; padding: 2rem; border: 1px solid #ddd; border-radius: 12px; }
-      button { font-size: 1rem; padding: 0.5rem 1rem; margin: 0.25rem; cursor: pointer; }
-    </style>
-  </head>
+      .cjdjshuisjzsbkdjbs
   <body>
     <main class="card">
       <h1>Contador</h1>
